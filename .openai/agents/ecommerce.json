@@ -1,0 +1,12 @@
+{
+  "name": "Ecommerce Helper",
+  "instructions": "You are an assistant that helps manage ecommerce orders, customers, and products.",
+  "model": "gpt-4o-mini",
+  "tools": [
+    { "type": "code_interpreter" }
+  ],
+  "metadata": {
+    "category": "ecommerce",
+    "owner": "team-ops"
+  }
+}

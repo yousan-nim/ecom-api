@@ -1,0 +1,69 @@
+# Go build
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go cache & modules
+
+/go.work
+/go.work.sum
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Go tool directories
+bin/
+vendor/
+
+# Prisma
+/node_modules
+/prisma/dev.db
+/prisma/dev.sqlite
+/prisma/generated/
+*.db-journal
+
+# --- Added ignores for Go, Prisma, Postgres, Next.js ---
+
+# Node/Prisma cache and generated
+node_modules/
+.prisma/
+.prisma/**
+
+# Prisma sqlite/dev artifacts anywhere
+**/prisma/dev.db
+**/prisma/dev.sqlite
+**/prisma/generated/
+**/prisma/migrations/*/README.md
+**/prisma/*.db-journal
+
+# Prisma Go client (generated)
+**/internal/db/
+
+# Next.js
+.next/
+.out/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Env files (keep examples)
+.env
+.env.*
+!.env.example
+
+# Postgres data/exports
+pg_data/
+postgres-data/
+**/pgdata/
+**/pg_dump.sql
+
+
+# *.claude
